@@ -1,0 +1,21 @@
+.ed-on [contenteditable]{outline:1px dashed rgba(120,255,200,.35);outline-offset:2px;cursor:text}
+.ed-on [contenteditable]:focus{outline:2px solid #5eead4;background:rgba(94,234,212,.08)}
+.ed-on a.absolute.inset-0{pointer-events:none}
+.ed-on body,body.ed-on{padding-bottom:64px}
+.ed-toolbar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 16px;background:#0b1110;border-top:1px solid #5eead4;font:600 12px 'JetBrains Mono',monospace;color:#d6f5ee}
+.ed-toolbar b{color:#5eead4}.ed-hint{opacity:.6;font-weight:400;margin-right:auto}
+.ed-toolbar button,.ed-modal button{font:inherit;color:#5eead4;background:#10201d;border:1px solid #2c5a52;border-radius:4px;padding:6px 10px;cursor:pointer}
+.ed-toolbar button:hover,.ed-modal button:hover{background:#5eead4;color:#04100d}
+.ed-modal-bg{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;padding:16px}
+.ed-modal{width:min(480px,100%);max-height:90vh;overflow:auto;background:#080b0b;border:1px solid #2c5a52;border-radius:8px;font:13px 'JetBrains Mono',monospace;color:#d6f5ee;box-shadow:0 0 40px rgba(94,234,212,.15)}
+.ed-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#10201d;border-bottom:1px solid #2c5a52;border-radius:8px 8px 0 0}
+.ed-bar b{margin-left:8px;color:#5eead4;font-weight:500}
+.ed-dot{width:10px;height:10px;border-radius:50%}.ed-dot.r{background:#ff5f56}.ed-dot.y{background:#ffbd2e}.ed-dot.g{background:#27c93f}
+.ed-modal label{display:flex;flex-direction:column;gap:4px;padding:10px 14px 0;color:#8fb8af}
+.ed-modal input,.ed-modal textarea{background:#000;border:1px solid #2c5a52;border-radius:4px;color:#d6f5ee;padding:8px;font:inherit}
+.ed-modal input:focus,.ed-modal textarea:focus{outline:none;border-color:#5eead4}
+.ed-pin input{letter-spacing:.4em;text-align:center}
+.ed-err{margin:10px 14px 0;color:#ff6b6b}.ed-row{display:flex;justify-content:flex-end;gap:8px;padding:14px}
+.ed-ok{background:#5eead4!important;color:#04100d!important}
+.ed-card-tools{position:absolute;top:8px;left:8px;z-index:30;display:flex;gap:6px}
+.ed-card-tools button{background:#000c;color:#5eead4;border:1px solid #5eead4;border-radius:4px;width:28px;height:28px;cursor:pointer}
