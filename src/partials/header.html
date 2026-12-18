@@ -1,0 +1,51 @@
+<!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-outline">
+    <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <!-- Logo -->
+      <a href="#hero" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm px-gutter-xs py-gutter-xs">
+        <!-- Custom Pixel-Art Terminal Logo -->
+        <svg viewBox="0 0 16 16" class="w-6 h-6 shrink-0" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="1" y="2" width="14" height="12" fill="#101615" stroke="#00E5FF" stroke-width="1"></rect>
+          <rect x="4" y="6" width="2" height="2" fill="#39FF88"></rect>
+          <rect x="6" y="8" width="2" height="2" fill="#39FF88"></rect>
+          <rect x="4" y="10" width="2" height="2" fill="#39FF88"></rect>
+          <rect x="9" y="10" width="4" height="2" fill="#00E5FF"></rect>
+        </svg>
+        <span class="font-mono text-mono-md font-semibold text-on-surface group-hover:text-primary transition-colors duration-state-change" data-design-text-token="mono-md">raiyan.dev</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="#about" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">About</a>
+        <a href="#academics" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">Academics</a>
+        <a href="#projects" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">Projects</a>
+        <a href="#research" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">Research</a>
+        <a href="#contact" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">Contact</a>
+      </nav>
+
+      <!-- Status Indicator & Mobile Menu Toggle -->
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: badge-status -->
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-secondary-container text-on-secondary-container border border-secondary font-mono text-mono-sm whitespace-nowrap">
+          <span class="w-2 h-2 rounded-full bg-secondary animate-status-pulse" aria-hidden="true"></span>
+          <span data-design-text-token="mono-sm">SYSTEM ONLINE</span>
+        </span>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" hidden class="md:hidden border-t border-outline bg-surface-container px-page-margin py-gutter-md">
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="#about" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./about</a>
+        <a href="#academics" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./academics</a>
+        <a href="#projects" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./projects</a>
+        <a href="#research" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./research</a>
+        <a href="#contact" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./contact</a>
+      </div>
+    </nav>
+  </header>

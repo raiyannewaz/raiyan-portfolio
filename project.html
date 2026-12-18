@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080B0B">
+  <meta name="description" content="Project page under construction.">
+  <title>Under Construction — raiyan.dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Press+Start+2P&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary min-h-screen overflow-x-hidden">
+<!-- Custom Retro Pixel Cursor (Arrow + Pointing Hand) -->
+  <div id="pixel-cursor" aria-hidden="true">
+    <svg id="cursor-arrow" viewBox="0 0 16 16" class="w-6 h-6 block" shape-rendering="crispEdges">
+      <path d="M1 1h2v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v2H7v3H5v-3H4v1H3v1H1V1z" fill="#080B0B"></path>
+      <path class="cursor-fill" d="M2 2h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1H6v3H5v-3H4v1H3v1H2V2z" fill="#E6F0ED"></path>
+    </svg>
+    <svg id="cursor-pointer" viewBox="0 0 16 16" class="w-6 h-6 hidden" shape-rendering="crispEdges">
+      <path d="M5 1h2v5h1V5h2v1h2v1h2v5h-1v2h-1v1H6v-1H5v-2H3v-2H2V8h2v1h1V1z" fill="#080B0B"></path>
+      <path class="cursor-fill" d="M6 2h1v5h1V6h1v2h1V7h1v2h1V8h1v4h-1v2H6v-2H4v-2H3V9h2v1h1V2z" fill="#00E5FF"></path>
+    </svg>
+  </div>
+<!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-outline">
+    <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <!-- Logo -->
+      <a href="index.html#hero" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm px-gutter-xs py-gutter-xs">
+        <!-- Custom Pixel-Art Terminal Logo -->
+        <svg viewBox="0 0 16 16" class="w-6 h-6 shrink-0" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="1" y="2" width="14" height="12" fill="#101615" stroke="#00E5FF" stroke-width="1"></rect>
+          <rect x="4" y="6" width="2" height="2" fill="#39FF88"></rect>
+          <rect x="6" y="8" width="2" height="2" fill="#39FF88"></rect>
+          <rect x="4" y="10" width="2" height="2" fill="#39FF88"></rect>
+          <rect x="9" y="10" width="4" height="2" fill="#00E5FF"></rect>
+        </svg>
+        <span class="font-mono text-mono-md font-semibold text-on-surface group-hover:text-primary transition-colors duration-state-change" data-design-text-token="mono-md">raiyan.dev</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="index.html#about" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">About</a>
+        <a href="index.html#academics" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">Academics</a>
+        <a href="index.html#projects" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">Projects</a>
+        <a href="index.html#research" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">Research</a>
+        <a href="index.html#contact" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="mono-sm">Contact</a>
+      </nav>
+
+      <!-- Status Indicator & Mobile Menu Toggle -->
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: badge-status -->
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-secondary-container text-on-secondary-container border border-secondary font-mono text-mono-sm whitespace-nowrap">
+          <span class="w-2 h-2 rounded-full bg-secondary animate-status-pulse" aria-hidden="true"></span>
+          <span data-design-text-token="mono-sm">SYSTEM ONLINE</span>
+        </span>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" hidden class="md:hidden border-t border-outline bg-surface-container px-page-margin py-gutter-md">
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="index.html#about" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./about</a>
+        <a href="index.html#academics" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./academics</a>
+        <a href="index.html#projects" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./projects</a>
+        <a href="index.html#research" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./research</a>
+        <a href="index.html#contact" class="mobile-nav-link font-mono text-mono-md text-on-surface-variant hover:text-primary py-gutter-xs" data-design-text-token="mono-md">./contact</a>
+      </div>
+    </nav>
+  </header>
+<main class="relative bg-pixel-grid min-h-[70vh] flex items-center">
+  <div class="max-w-3xl mx-auto px-page-margin py-section-lg w-full flex flex-col gap-gutter-lg">
+    <span id="project-id" class="font-pixel text-pixel-sm text-secondary">PROJECT_000</span>
+    <h1 id="project-name" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface">Project</h1>
+    <div class="terminal-zone bg-surface-container border border-outline rounded-md px-gutter-lg py-gutter-lg font-mono text-mono-md flex flex-col gap-gutter-sm">
+      <p class="text-secondary">guest@raiyan.dev:~$ cat status.txt</p>
+      <p class="pl-4 text-primary flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined" aria-hidden="true">construction</span>
+        UNDER CONSTRUCTION
+        <span class="inline-block w-2 h-4 bg-secondary animate-blink" aria-hidden="true"></span>
+      </p>
+      <p class="pl-4 text-on-surface-variant">This project page is not ready yet. Check back soon.</p>
+    </div>
+    <div><a href="index.html#projects" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md border border-primary text-primary font-mono text-mono-sm hover:bg-primary hover:text-on-primary transition-colors duration-state-change">&larr; Back to projects</a></div>
+  </div>
+</main>
+<footer class="border-t border-outline bg-surface-container-lowest py-gutter-xl">
+    <div class="max-w-7xl mx-auto px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-mono text-mono-sm">
+      <div class="flex flex-col gap-gutter-xs">
+        <p class="text-secondary" data-design-text-token="mono-sm">raiyan@portfolio:~$ <span class="text-on-surface">exit</span></p>
+        <p class="text-on-surface-variant" data-design-text-token="mono-sm">&#34;Thanks for exploring my digital space.&#34;</p>
+      </div>
+      <p class="text-on-surface-variant" data-design-text-token="mono-sm">© 2026 Raiyan — Built with curiosity.</p>
+    </div>
+  </footer>
+  <script src="js/nav.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>
